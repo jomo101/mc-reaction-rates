@@ -1,0 +1,11 @@
+# R session state
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# macOS
+.DS_Store
+
+# Reference PDFs are not redistributable; keep them local
+docs/*.pdf
